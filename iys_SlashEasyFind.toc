@@ -1,0 +1,8 @@
+## Interface: 50504, 11509, 16001, 20506, 120107, 120105, 120100, 120007, 120001, 120000
+## Title: SlashEasyFind
+## Category: iys industries
+## Notes: just a keybind that opens EasyFind with / already pretyped since they probably won't do it themselves
+## Dependencies: EasyFind
+## Version: 0.0.1-SNAPSHOT
+
+iys_SlashEasyFind.lua

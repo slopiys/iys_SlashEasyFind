@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="SLASHEASYFIND_OPEN" header="SLASHEASYFIND" category="ADDONS">
+		iys_SlashEasyFind_Open()
+	</Binding>
+</Bindings>
